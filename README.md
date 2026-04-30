@@ -6,3 +6,5 @@ This is my first GitHub repository.
 - How to create a repository
 - How to edit files
 - How to save changes# my-first-github-practice
+## About me
+I am learning GitHub step by step.
